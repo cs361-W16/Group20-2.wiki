@@ -8,4 +8,4 @@ Conversation:
     Each Suit consists of 1-7, Jack, Knight, and King. The "Ace" is 1, and is low. 
 -The game logic (such as remove and move) should work for both decks. 
 
-Confirmation:
+Confirmation:To check to make sure the goals stated above were reached, we played  the game with each deck multiple times.
